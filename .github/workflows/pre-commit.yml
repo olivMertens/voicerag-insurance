@@ -1,0 +1,130 @@
+name: Pre-commit checks
+
+on:
+  workflow_dispatch:
+
+jobs:
+  lint-backend:
+    name: Lint Python backend
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install ruff
+        run: pip install ruff
+
+      - name: Ruff check
+        run: ruff check app/backend/ app/api/ --config pyproject.toml
+
+      - name: Ruff format check
+        run: ruff format --check app/backend/ app/api/ --config pyproject.toml
+
+  lint-frontend:
+    name: Lint & build frontend
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: app/frontend
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: TypeScript type check
+        run: npx tsc --noEmit
+
+      - name: Build
+        run: npm run build
+
+  lint-mermaid:
+    name: Validate Mermaid diagrams
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Install mermaid-cli
+        run: npm install -g @mermaid-js/mermaid-cli
+
+      - name: Extract and validate Mermaid diagrams
+        run: |
+          # Extract mermaid blocks from markdown files
+          python3 -c "
+          import re, sys, pathlib, tempfile, subprocess
+          errors = 0
+          config = pathlib.Path(tempfile.mktemp(suffix='.json'))
+          config.write_text('{\"args\": [\"--no-sandbox\"]}')
+          for md in pathlib.Path('.').rglob('*.md'):
+              content = md.read_text(encoding='utf-8', errors='ignore')
+              blocks = re.findall(r'\`\`\`mermaid\n(.*?)\`\`\`', content, re.DOTALL)
+              for i, block in enumerate(blocks):
+                  tmp = pathlib.Path(tempfile.mktemp(suffix='.mmd'))
+                  out = tmp.with_suffix('.svg')
+                  tmp.write_text(block)
+                  result = subprocess.run(
+                      ['mmdc', '-i', str(tmp), '-o', str(out), '-p', str(config)],
+                      capture_output=True, text=True
+                  )
+                  if result.returncode != 0:
+                      print(f'ERROR: {md} block {i+1}')
+                      print(result.stderr)
+                      errors += 1
+                  else:
+                      print(f'OK: {md} block {i+1}')
+                  tmp.unlink()
+                  out.unlink(missing_ok=True)
+          sys.exit(1 if errors else 0)
+          "
+
+  docs-check:
+    name: Verify docs are up to date
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check required docs exist
+        run: |
+          for f in README.md \
+                   docs/customizing_deploy.md \
+                   docs/existing_services.md \
+                   docs/manual_setup.md \
+                   docs/enhanced_ai_search_implementation.md \
+                   .github/copilot-instructions.md; do
+            if [ ! -f "$f" ]; then
+              echo "::error::Missing required documentation: $f"
+              exit 1
+            fi
+          done
+          echo "All required documentation files present."
+
+      - name: Check README has architecture diagram
+        run: |
+          if ! grep -q "Architecture" README.md; then
+            echo "::error::README.md missing Architecture section"
+            exit 1
+          fi
+
+  security-check:
+    name: Check for secrets
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Scan for hardcoded secrets
+        run: |
+          # Check for common secret patterns in tracked files
+          if git grep -lP '(api[_-]?key|secret|password)\s*[:=]\s*["\x27][A-Za-z0-9+/=]{20,}' -- '*.py' '*.ts' '*.tsx' '*.json' ':!*.lock' ':!node_modules'; then
+            echo "::warning::Possible hardcoded secrets detected. Review the files above."
+          fi

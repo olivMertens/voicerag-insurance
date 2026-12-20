@@ -1,0 +1,423 @@
+{
+    "app": {
+        "title": "保険エージェントとお話しください",
+        "subtitle": "保険のためのスマート音声アシスタント",
+        "footer": "Azure AI Search + {{engine}} in Microsoft Foundryで構築",
+        "stopRecording": "会話を停止",
+        "startRecording": "会話を開始",
+        "stopConversation": "会話を停止",
+        "confirmReset": "会話を再開してもよろしいですか？すべてのメッセージが削除されます。",
+        "textPlaceholder": "メッセージを入力してください...",
+        "you": "あなた",
+        "assistant": "アシスタント",
+        "chatHint": "質問を入力すると、GPT-Audioによる音声回答が生成されます",
+        "sendMessage": "メッセージを送信"
+    },
+    "status": {
+        "notRecordingMessage": "Contosoの保険について質問してください。ヘルプ（？アイコン）からコピー用の例を開けます。",
+        "starting": "会話を開始しています。数秒かかることがあります。マイクへのアクセスを求められたら許可してください。",
+        "cancelStart": "開始をキャンセル",
+        "connectionError": "会話を開始できませんでした。もう一度お試しください。",
+        "conversationInProgress": "お話しください。"
+    },
+    "common": {
+        "close": "閉じる",
+        "dismiss": "閉じる",
+        "loading": "読み込み中...",
+        "saving": "保存中..."
+    },
+    "mode": {
+        "label": "会話モード",
+        "voice": "音声",
+        "text": "テキスト",
+        "voiceHelp": "自然に話してください。アシスタントが聞き取り、ソースを検索して音声で回答します。",
+        "textHelp": "質問を入力してください。音声回答、プレミアム音声、ソース確認のテストに便利です。"
+    },
+    "voice": {
+        "settingsLocked": "設定を変更するには、音声会話を終了するか、新しいテキスト会話を開始してください。",
+        "avatar": "アバター",
+        "naturalVoice": "プレミアム音声",
+        "enableAvatar": "アバターを有効化",
+        "disableAvatar": "アバターを無効化",
+        "enableNaturalVoice": "プレミアム音声を有効化",
+        "disableNaturalVoice": "プレミアム音声を無効化",
+        "avatarVoiceLabel": "アバター音声",
+        "naturalVoiceLabel": "プレミアム音声",
+        "familyLabel": "プレミアム音声ファミリー",
+        "family": {
+            "dragon-hd": "Dragon HD",
+            "mai-voice-2": "MAI-Voice-2"
+        },
+        "avatarCharacterLabel": "アバターキャラクター",
+        "avatarStyleLabel": "アバタースタイル",
+        "avatarVoiceHint": "アバターは互換性のある Dragon HD 音声を使用します。MAI-Voice-2 はアバターなしのプレミアム音声で利用できます。"
+    },
+    "audio": {
+        "responseTitle": "AI音声応答",
+        "voiceLabel": "音声: {{voice}}",
+        "generating": "生成中...",
+        "seek": "音声をシーク",
+        "play": "再生",
+        "pause": "一時停止",
+        "stop": "停止",
+        "download": "音声ファイルをダウンロード",
+        "volume": "音量",
+        "transcriptLabel": "音声文字起こし",
+        "statusGenerating": "音声を生成中...",
+        "statusNoAudio": "音声はありません",
+        "statusLoading": "音声を読み込み中...",
+        "statusPlaying": "再生中",
+        "statusReady": "再生できます"
+    },
+    "region": {
+        "slow": "{{region}} の応答が遅くなっています ({{latency}} ms)",
+        "switchTo": "{{region}} に切り替え"
+    },
+    "theme": {
+        "title": "インターフェーステーマ",
+        "contoso": "Contoso",
+        "contosoDesc": "Contoso の白、緑、オレンジ",
+        "white": "白",
+        "whiteDesc": "クリーンなライトテーマ",
+        "black": "黒",
+        "blackDesc": "エレガントなダークテーマ",
+        "saved": "テーマは自動的に保存されます"
+    },
+    "controls": {
+        "toggleTranscript": "文字起こしの表示切替",
+        "changeTheme": "テーマを変更",
+        "stopCapture": "キャプチャを停止",
+        "startCapture": "質問をキャプチャ",
+        "capturedCount": "{{count}}件の質問をキャプチャ"
+    },
+    "avatar": {
+        "title": "アバター",
+        "video": "ビデオ",
+        "photo": "写真",
+        "custom": "カスタム",
+        "face": "顔",
+        "person": "人物",
+        "connecting": "接続中…",
+        "starting": "アバターを準備しています。数秒かかることがあります。",
+        "connected": "接続済み",
+        "disconnected": "切断",
+        "framingLabel": "フレーミング"
+    },
+    "settings": {
+        "title": "設定",
+        "hdVoice": "プレミアム音声 (Dragon/MAI)",
+        "avatar": "アバター (ビデオ)",
+        "customAvatar": "カスタムアバター",
+        "transcript": "文字起こし",
+        "help": "ヘルプと例",
+        "debugPanel": "デバッグパネル",
+        "proactiveSelling": "プロアクティブ販売 (Cerise)",
+        "region": "リアルタイムリージョン",
+        "regionHint": "音声用のFoundryリージョンを切り替えます。変更後は会話を再開してください。",
+        "demoFeatures": "デモオプション",
+        "tabs": { "demo": "基本", "display": "表示", "observability": "診断", "advanced": "詳細" },
+        "expertFeatures": "詳細オプション",
+        "hdVoiceDesc": "自然な Dragon HD と MAI-Voice 音声を有効にします。",
+        "avatarDesc": "回答を話すアバターを表示します。",
+        "customAvatarDesc": "カスタムアバターIDを使用できます。",
+        "telemetryDesc": "メトリックとツール呼び出しを表示します。",
+        "transcriptDesc": "ユーザーとアシスタントの文字起こしを表示します。",
+        "helpDesc": "ガイドと質問例を表示します。",
+        "debugPanelDesc": "診断用の内部タイミングを表示します。",
+        "proactiveSellingDesc": "Cerise を有効にします。提案は利用可能なデモデータのみに基づきます。",
+        "cerisePrompt": "Cerise ペルソナのプロンプト",
+        "cerisePromptHint": "全ユーザーで共有され、新しいテキスト応答と音声セッションに適用されます。サーバー再起動時にリセットされます。",
+        "cerisePromptSave": "プロンプトを保存",
+        "cerisePromptReset": "既定のプロンプトに戻す",
+        "cerisePromptSaveError": "Cerise プロンプトを保存できませんでした。",
+        "advanced": "技術設定",
+        "voiceLiveModel": "Voice Live モデル",
+        "voiceLiveModelHint": "Voice Live がホストするため、デプロイは不要です。次の音声セッションから適用されます。Mini は低価格の Standard 階層です。",
+        "realtimeModel": "Realtime モデル",
+        "realtimeModelHint": "次の Realtime 接続で使用する Azure OpenAI デプロイです。",
+        "model15Hint": "比較用に残しています。gpt-realtime-1.5 は、応答の先頭に余分なトークン（数字やラベル）が付くことがあります。推奨は gpt-realtime-2.1 です。",
+        "apiVersion": "API バージョン",
+        "apiVersionGa": "GA",
+        "apiVersionPreview": "プレビュー",
+        "apiVersionHintGa": "GA: 仕様が安定しており推奨です。WebRTC はサービス側ではまだプレビュー機能です。",
+        "apiVersionHintPreview": "2026 年 6 月のプレビュー: 追加された機能はすべて、より新しい GA 2026-07-15 にも含まれています。比較用にのみ有用で、予告なく変更されることがあります。",
+        "apiVersionSameCode": "コード変更は不要です。提供しているすべてのバージョンで、アプリは同じイベントを受け取り、ツールを 1 つずつ呼び出します（計測済み）。次の音声セッションから適用されます。",
+        "apiVersionDocs": "{{version}} の新機能（Microsoft Learn）",
+        "apiVersionRealtime": "Realtime リレー: GA v1（/openai/v1/realtime）のみです。プレビュー API は 2026 年 4 月 30 日に廃止されたため、選択肢はありません。バージョンを選ぶには Voice Live に切り替えてください。",
+        "useVectorQuery": "ハイブリッドベクトル検索",
+        "hdStyle": "プレミアム音声スタイル",
+        "hdStyleHint": "Dragon HD 音声に適用されます。MAI-Voice-2 は汎用スタイル指定なしで自然な韻律を使用します。",
+        "hdStyleDegree": "スタイルの強さ",
+        "transcriptionLang": "Realtime 文字起こし言語",
+        "realtimeTranscriptionModel": "ライブ文字起こしモデル",
+        "realtimeTranscriptionHint": "Realtime マイクストリームで使用します。MAI-Transcribe モデルはここでは使用できません。",
+        "langFrench": "フランス語",
+        "langEnglish": "英語",
+        "langGerman": "ドイツ語",
+        "langSpanish": "スペイン語",
+        "langJapanese": "日本語",
+        "langAuto": "自動検出",
+        "latencyToast": "ターンごとの遅延",
+        "latencyToastDesc": "各段階の所要時間と Application Insights のトレース ID を表示します。"
+    },
+    "transcript": {
+        "title": "文字起こし",
+        "download": "文字起こしをダウンロード",
+        "close": "パネルを閉じる",
+        "tabRealtime": "リアルタイム",
+        "tabCapture": "音声キャプチャ",
+        "userLivePrefix": "ユーザー",
+        "inProgress": "処理中...",
+        "generating": "生成中...",
+        "empty": "話し始めると会話の文字起こしが表示されます",
+        "noTranscriptToDownload": "ダウンロードできる文字起こしがありません",
+        "roleUser": "ユーザー",
+        "roleAssistant": "AIアシスタント"
+    },
+    "telemetry": {
+        "title": "テレメトリ Microsoft Foundry",
+        "refresh": "データを更新",
+        "tabOverview": "概要",
+        "tabTools": "ツール",
+        "statsToolCalls": "ツール呼び出し",
+        "statsSearches": "検索",
+        "knowledgeBase": "ナレッジベース",
+        "active": "稼働中",
+        "none": "なし",
+        "recentTools": "最近使用したツール",
+        "searchPreview": "検索: \"{{query}}\"",
+        "noToolsUsed": "使用したツールはありません",
+        "callsAppearHere": "ツール呼び出しがここに表示されます",
+        "toolCallTraces": "ツール呼び出しトレース",
+        "noToolCalls": "ツール呼び出しはありません",
+        "unavailable": "テレメトリは利用できません"
+    },
+    "tech": {
+        "title": "使用技術",
+        "close": "閉じる",
+        "frontend": "フロントエンド",
+        "backend": "バックエンド",
+        "ai": "AI",
+        "searchData": "検索とデータ",
+        "observability": "可観測性",
+        "infrastructure": "インフラ",
+        "react": "Hooksを備えたモダンなUIライブラリ",
+        "typescript": "JavaScriptの静的型付け",
+        "tailwind": "Utility-first CSSフレームワーク",
+        "vite": "高速ビルドツール",
+        "lucide": "モジュラーSVGアイコン",
+        "python": "主要プログラミング言語",
+        "aiohttp": "非同期Webフレームワーク",
+        "azureIdentity": "Azure認証",
+        "pydantic": "データ検証",
+        "azureOpenAI": "リアルタイムGPTモデル",
+        "whisper": "音声認識",
+        "tts": "音声合成",
+        "azureAISearch": "ハイブリッドなセマンティック検索",
+        "vectorSearch": "ベクトル検索",
+        "blob": "ドキュメントストレージ",
+        "azureMonitor": "監視とテレメトリ",
+        "opentelemetry": "分散トレーシング",
+        "appInsights": "分析と診断",
+        "liveMetrics": "ライブメトリクス",
+        "containerApps": "サーバレスホスティング",
+        "acr": "プライベートDockerレジストリ",
+        "bicep": "Infrastructure as Code",
+        "azd": "自動デプロイ",
+        "architecture": "アーキテクチャ",
+        "architectureBody": "RAGアーキテクチャと可観測性、Azureへの自動デプロイを備えたモダンなクラウドネイティブアプリ"
+    },
+    "debugTiming": {
+        "title": "処理時間の診断",
+        "clear": "測定値を消去",
+        "close": "診断パネルを閉じる",
+        "resize": "パネルサイズを変更 ({{size}})",
+        "size": {
+            "compact": "コンパクト",
+            "normal": "標準",
+            "wide": "幅広"
+        },
+        "runCount": "{{count}} 件",
+        "running": "実行中",
+        "completed": "完了",
+        "failed": "失敗",
+        "emptyTitle": "測定値はまだありません",
+        "emptyHint": "会話を始めるか、アバターを接続すると診断を開始します。"
+    },
+    "help": {
+        "open": "ヘルプと例",
+        "title": "利用ガイド - Contoso AIアシスタント",
+        "subtitle": "質問タイプ、API、機能を確認できます。例をコピーして試してください。",
+        "nav": {
+            "overview": "概要",
+            "questionTypes": "質問タイプ",
+            "apis": "利用可能なAPI",
+            "features": "機能"
+        },
+        "overview": {
+            "title": "概要",
+            "subtitle": "このデモで音声 + RAGアシスタントを使う方法。",
+            "howToTitle": "はじめに",
+            "bullets": [
+                "コンテキストを付与： “I’m <name> / 私は<名前>” のように名乗るとデモデータが使いやすくなります。",
+                "短く具体的に質問（契約、事故/保険金請求、アシスタンス、代理店、天気など）。",
+                "音声またはテキストを選び、必要に応じてプレミアム音声やアバターを有効にします。",
+                "利用可能な場合は Sources/grounding を確認して根拠をチェック。",
+                "「質問タイプ」タブから例文をコピーして試せます。",
+                "設定（⚙️）で『プロアクティブ販売 (Cerise)』を有効にすると、架空のデモデータに基づく提案を試せます。"
+            ]
+        },
+        "questions": {
+            "title": "質問例",
+            "subtitle": "デモデータに基づく例（アイコンをクリックしてコピー）。",
+            "groups": [
+                {
+                    "title": "個人情報 · 契約",
+                    "items": [
+                        "私はJérôme Pareilleです。団体医療保険の契約内容（受益者、保険料、状況）を教えてください。",
+                        "私はJean Dupontです。私の契約（種類、保険料、状況）を確認できますか？",
+                        "私はAnne Lefebvreです。業務用保険の契約（業種、保険料、状況）を教えてください。",
+                        "私はSophie Duboisです。医療保険の補償内容と被保険者の人数は？"
+                    ]
+                },
+                {
+                    "title": "事故・保険金請求 · 申請と状況",
+                    "items": [
+                        "私はJean Dupontです。自動車事故を起こしました。保険金請求の状況（査定、過失割合）は？",
+                        "私はMarie Martinです。自宅で漏水がありました。最初の手順と必要書類は？",
+                        "私はJulien Moreauです。バイクが盗難に遭いました。期限と必要書類（届出、領収書など）は？",
+                        "私はCatherine Leroyです。フロントガラス破損の請求の状況は？",
+                        "私はMichel Rousseauです。暴風で屋根が損傷しました。申告方法と必要な証拠は？",
+                        "私はPierre Leroyです。生命保険から8,000ユーロの一部引き出しの申請の状況は？",
+                        "私はJérôme Pareilleです。歯科治療の申請の状況と、送るべき書類は？"
+                    ]
+                },
+                {
+                    "title": "アシスタンス · 代理店と連絡先",
+                    "items": ["24/7アシスタンスや最寄りの代理店に連絡するには？", "ボルドーのContoso代理店はどこで、アドバイザーは誰ですか？"]
+                },
+                {
+                    "title": "住宅保険 · 手続き",
+                    "items": [
+                        "盗難や自然災害の申告期限は？",
+                        "猫がカーテンを壊しました。損害賠償保険はペットの損害をカバーしますか？"
+                    ]
+                },
+                {
+                    "title": "公的情報 · 天気、洪水",
+                    "items": [
+                        "今日、ボルドーに気象警報や洪水リスクはありますか？",
+                        "私はMichel Rousseauです。住宅契約から私の市町村を調べて、そこに洪水リスクがあるか教えてください。",
+                        "今日のパリの天気は？"
+                    ]
+                },
+                {
+                    "title": "プロアクティブ販売 · Cerise 🎯",
+                    "items": [
+                        "こんにちは、Jean Dupontです。自動車事故の件でお電話しました。",
+                        "Catherine Leroyです。フロントガラスの問題がありました。私の案件の状況は？",
+                        "Julien Moreauです。バイクが盗まれました。捜査の進展は？",
+                        "ありがとうCerise、もう質問はありません。"
+                    ]
+                }
+            ]
+        },
+        "apis": {
+            "title": "利用可能なAPI",
+            "subtitle": "検索や情報取得のためにアシスタントが呼び出せるツール。",
+            "none": "APIがありません。",
+            "items": [
+                {
+                    "name": "search",
+                    "description": "ナレッジベース検索（保険関連回答の前に必須）。"
+                },
+                {
+                    "name": "report_grounding",
+                    "description": "利用したソース + 信頼度を表示（UI向け）。"
+                },
+                {
+                    "name": "get_policies",
+                    "description": "デモの契約/ポリシーを取得。"
+                },
+                {
+                    "name": "get_claims",
+                    "description": "申請済みの請求/事故情報を取得（状況、金額、日付など）。"
+                },
+                {
+                    "name": "get_agencies",
+                    "description": "デモ代理店（リヨン、パリ、ボルドー）とそのアドバイザーを検索。"
+                },
+                {
+                    "name": "get_contact_info",
+                    "description": "Contosoの連絡先情報を取得。"
+                },
+                {
+                    "name": "search_public_context",
+                    "description": "Météo-France、Vigicrues、Géorisques から公的情報（天気、警報、洪水）を取得。契約の補償の代わりにはなりません。"
+                }
+            ]
+        },
+        "features": {
+            "title": "機能",
+            "subtitle": "このデモの見どころ（UX + AI）。",
+            "items": [
+                "Azure Voice Live によるリアルタイム音声会話（音声認識 + 音声応答）、または音声応答付きテキストチャット。",
+                "アニメーションアバター（Azure Speech）とプレミアム音声でアシスタントを表現。",
+                "RAG：ナレッジベース検索による根拠ある回答（ソースを表示）。",
+                "MCPサーバー経由のデモ顧客データ（契約、請求、代理店、連絡先）。",
+                "公的情報：公式サイトの天気、警報、洪水情報を公的ソースとして表示。",
+                "質問例のワンクリックコピー。",
+                "文字起こし、デバッグパネル、テレメトリでツール呼び出しとレイテンシを可視化。",
+                "Azureへのクラウドネイティブデプロイ（Container Apps + azd）。",
+                "プロアクティブペルソナ Cerise：利用可能な架空データに基づく案内を行い、未確認の割引や警報は提示しません（⚙️設定で有効化）。"
+            ]
+        },
+        "copy": "コピー",
+        "copied": "コピーしました",
+        "close": "閉じる",
+        "noExamples": "例がありません。",
+        "techTitle": "このデモの技術構成",
+        "techBody": "• 音声会話：Azure Voice Live（gpt-realtime-2.1）、WebRTC + WebSocketフォールバック\n• Azure OpenAI Realtime（上級エンジン）とGPT-Audio（音声応答付きテキストチャット）\n• Azure AI Search（ハイブリッド検索 + セマンティックランキング）とGrounding用Embeddings\n• Azure Speech：Dragon HD / MAI-Voice音声、アバター、MAI-Transcribe文字起こし\n• デモ顧客データ用MCPサーバー、公的ソース用Web IQ\n• ホスティング：Azure Container Apps / デプロイ：azd"
+    },
+    "history": {
+        "answerHistory": "回答履歴",
+        "noHistory": "まだ会話履歴がありません。"
+    },
+    "groundingFiles": {
+        "title": "保険情報",
+        "description": "質問への回答に使用されたソース。"
+    },
+    "voiceSelector": {
+        "realtimeVoice": "リアルタイム音声",
+        "textChatVoice": "テキストチャット音声",
+        "selectVoice": "AIアシスタントの音声を選択してください",
+        "selected": "選択中",
+        "footerNote": "音声の変更はリアルタイムとGPT-Audioの両モードに適用されます",
+        "voices": {
+            "alloy": "ニュートラルでバランスの取れた声",
+            "ash": "温かくフレンドリーな声",
+            "ballad": "物語的で表現力豊かな声",
+            "cedar": "穏やかで安定した声",
+            "coral": "明るくエネルギッシュな声",
+            "echo": "クリアでプロフェッショナルな声",
+            "marin": "洗練されたエレガントな声",
+            "sage": "知的で落ち着いた声",
+            "shimmer": "軽やかで心地よい声",
+            "verse": "詩的でリズミカルな声"
+        }
+    },
+    "latency": {
+        "title": "ターンの遅延",
+        "close": "閉じる",
+        "tool": "ツール {{name}}",
+        "failed": "失敗",
+        "copyTrace": "トレース ID をコピー",
+        "copied": "トレース ID をコピーしました",
+        "slowestHint": "{{stage}} が目標 {{budget}} を超えています。",
+        "stage": {
+            "connect": "Voice Live 接続",
+            "negotiate": "WebRTC ネゴシエーション",
+            "first_audio": "質問後の最初の音声"
+        }
+    }
+}

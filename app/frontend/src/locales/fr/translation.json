@@ -1,0 +1,501 @@
+{
+    "demoLab": {
+        "connectionError": "La session Voice Live est indisponible ou interrompue. Réessayez ou choisissez Azure OpenAI Realtime.",
+        "microphoneError": "Le microphone ne s’ouvre pas. Vérifiez son accès dans le navigateur, puis réessayez.",
+        "title": "Le labo Myrtille",
+        "intro": "Consultez les sources publiques sans partager votre dossier.",
+        "webTitle": "Vigilance et sources officielles",
+        "webHint": "Web IQ recherche des sources publiques sur les pluies et les crues. Seule la ville de démonstration est envoyée.",
+        "city": "Ville",
+        "search": "Rechercher les sources",
+        "searching": "Recherche des sources officielles…",
+        "webNotice": "Citations trouvées sur le Web public. Consultez le bulletin officiel pour vérifier les alertes en cours.",
+        "noSources": "Aucune source officielle trouvée. Cela ne signifie pas qu’il n’y a pas d’alerte.",
+        "webError": "La recherche Web IQ a échoué. Réessayez dans un instant."
+    },
+    "publicContext": {
+        "title": "Informations publiques locales",
+        "weather": "Météo",
+        "flood": "Crues et risques naturels",
+        "close": "Fermer",
+        "notice": "Vérifiez les informations auprès de la source officielle. Elles ne déterminent pas les garanties du contrat.",
+        "empty": "Aucune source officielle trouvée. Cela ne confirme pas l'absence de risque."
+    },
+    "app": {
+        "title": "Parlez à votre agent d'assurance",
+        "subtitle": "Assistant vocal intelligent pour vos assurances",
+        "footer": "Construit avec Azure AI Search + {{engine}} dans Microsoft Foundry",
+        "stopRecording": "Arrêter la conversation",
+        "startRecording": "Démarrer la conversation",
+        "stopConversation": "Arrêter la conversation",
+        "confirmReset": "Êtes-vous sûr de vouloir redémarrer la conversation ? Tous les messages seront effacés.",
+        "textPlaceholder": "Tapez votre message ici...",
+        "you": "Vous",
+        "assistant": "Assistant",
+        "chatHint": "Tapez votre question et recevez une réponse audio générée par GPT-Audio",
+        "sendMessage": "Envoyer le message"
+    },
+    "status": {
+        "notRecordingMessage": "Posez une question sur vos contrats Contoso. Ouvrez l’aide (icône ?) pour des exemples à copier-coller.",
+        "starting": "La conversation démarre… Cela peut prendre quelques secondes. Si le navigateur le demande, autorisez l’accès au micro.",
+        "cancelStart": "Annuler le démarrage",
+        "connectionError": "Impossible de démarrer la conversation. Veuillez réessayer.",
+        "conversationInProgress": "Vous pouvez parler."
+    },
+    "common": {
+        "close": "Fermer",
+        "dismiss": "Ignorer",
+        "loading": "Chargement...",
+        "saving": "Enregistrement..."
+    },
+    "mode": {
+        "label": "Mode de conversation",
+        "voice": "Vocal",
+        "text": "Texte",
+        "voiceHelp": "Parlez naturellement : l'assistant écoute, recherche dans les sources, puis répond à voix haute.",
+        "textHelp": "Écrivez votre question : idéal pour tester les réponses audio, les voix premium et les sources."
+    },
+    "voice": {
+        "settingsLocked": "Arrêtez la conversation vocale ou démarrez une nouvelle conversation texte pour modifier les réglages.",
+        "avatar": "Avatar",
+        "naturalVoice": "Voix premium",
+        "enableAvatar": "Activer l'avatar",
+        "disableAvatar": "Désactiver l'avatar",
+        "enableNaturalVoice": "Activer la voix premium",
+        "disableNaturalVoice": "Désactiver la voix premium",
+        "avatarVoiceLabel": "Voix de l'avatar",
+        "naturalVoiceLabel": "Voix premium",
+        "familyLabel": "Famille de voix premium",
+        "family": {
+            "dragon-hd": "Dragon HD",
+            "mai-voice-2": "MAI-Voice-2"
+        },
+        "avatarCharacterLabel": "Personnage de l'avatar",
+        "avatarStyleLabel": "Style de l'avatar",
+        "avatarVoiceHint": "L’avatar parle avec les voix Dragon HD. MAI-Voice-2 reste disponible en voix premium sans avatar.",
+        "customizeAvatar": "Personnaliser l’avatar",
+        "hideAvatarSettings": "Masquer les réglages de l’avatar",
+        "avatarTypeLabel": "Type d’avatar"
+    },
+    "audio": {
+        "responseTitle": "Réponse audio IA",
+        "voiceLabel": "Voix : {{voice}}",
+        "generating": "Génération...",
+        "seek": "Se déplacer dans l'audio",
+        "play": "Lire",
+        "pause": "Pause",
+        "stop": "Arrêter",
+        "download": "Télécharger le fichier audio",
+        "volume": "Volume",
+        "transcriptLabel": "Transcription audio",
+        "statusGenerating": "Génération de l'audio...",
+        "statusNoAudio": "Aucun audio disponible",
+        "statusLoading": "Chargement de l'audio...",
+        "statusPlaying": "Lecture",
+        "statusReady": "Prêt à lire"
+    },
+    "region": {
+        "slow": "Réponse lente ({{latency}} ms) sur {{region}}",
+        "switchTo": "Passer à {{region}}"
+    },
+    "theme": {
+        "title": "Thème de l'interface",
+        "contoso": "Contoso",
+        "contosoDesc": "Blanc, vert et orange Contoso",
+        "white": "Blanc",
+        "whiteDesc": "Thème clair et minimaliste",
+        "black": "Noir",
+        "blackDesc": "Thème sombre élégant",
+        "saved": "Le thème est automatiquement sauvegardé"
+    },
+    "controls": {
+        "toggleTranscript": "Afficher/Masquer les transcriptions",
+        "changeTheme": "Changer le thème",
+        "stopCapture": "Arrêter la capture",
+        "startCapture": "Capturer la question",
+        "capturedCount": "{{count}} question(s) capturée(s)",
+        "newConversation": "Nouvelle conversation",
+        "toolbar": "Outils de la démo"
+    },
+    "avatar": {
+        "title": "Avatar",
+        "video": "Vidéo",
+        "photo": "Photo",
+        "custom": "Personnalisé",
+        "face": "Visage",
+        "person": "Personne",
+        "connecting": "Connexion…",
+        "starting": "L’avatar se prépare. Cela peut prendre quelques secondes.",
+        "connected": "Connecté",
+        "disconnected": "Déconnecté",
+        "unavailable": "Avatar indisponible. Réessayez ou continuez sans avatar.",
+        "framingLabel": "Cadrage"
+    },
+    "settings": {
+        "title": "Paramètres",
+        "voiceExpert": "Moteur vocal (avancé)",
+        "requestFailed": "Impossible de modifier les paramètres. Réessayez.",
+        "runtimeScope": "Ces réglages techniques sont partagés entre les utilisateurs du serveur. Les changements vocaux peuvent nécessiter une reconnexion.",
+        "premiumPath": "S'applique à la synthèse Speech premium séparée, pas à la voix Voice Live.",
+        "hdVoice": "Voix premium (Dragon/MAI)",
+        "avatar": "Avatar (Vidéo)",
+        "customAvatar": "Avatar personnalisé",
+        "transcript": "Transcriptions",
+        "help": "Aide & exemples",
+        "debugPanel": "Panneau debug",
+        "proactiveSelling": "Persona proactive (Cerise)",
+        "region": "Région Realtime",
+        "regionHint": "Changer la région Foundry pour la voix. Redémarrez la conversation après.",
+        "demoFeatures": "Options de démonstration",
+        "tabs": { "demo": "Essentiel", "display": "Affichage", "observability": "Diagnostic", "advanced": "Avancé" },
+        "expertFeatures": "Options avancées",
+        "hdVoiceDesc": "Affiche le bouton Voix premium (Dragon HD, MAI-Voice).",
+        "avatarDesc": "Affiche le bouton Avatar (avatar vidéo parlant).",
+        "customAvatarDesc": "Autorise un identifiant d'avatar personnalisé.",
+        "telemetryDesc": "Affiche les métriques et appels d'outils.",
+        "transcriptDesc": "Affiche les transcriptions utilisateur et assistant.",
+        "helpDesc": "Affiche le guide et les exemples de questions.",
+        "debugPanelDesc": "Affiche les temps internes pour le diagnostic.",
+        "proactiveSellingDesc": "Active Cerise : conseils fondés uniquement sur les données de démonstration disponibles.",
+        "cerisePrompt": "Prompt du persona Cerise",
+        "cerisePromptHint": "Partagé entre utilisateurs ; appliqué aux nouveaux tours texte et aux nouvelles sessions vocales. Réinitialisé au redémarrage du serveur.",
+        "cerisePromptSave": "Enregistrer le prompt",
+        "cerisePromptReset": "Restaurer le prompt par défaut",
+        "cerisePromptSaveError": "Impossible d'enregistrer le prompt Cerise.",
+        "advanced": "Réglages techniques",
+        "voiceLiveModel": "Modèle Voice Live",
+        "voiceLiveModelHint": "Hébergé par Voice Live, sans déploiement. S'applique à la prochaine session vocale. Mini est le palier Standard, moins cher.",
+        "realtimeModel": "Modèle Realtime",
+        "realtimeModelHint": "Déploiement Azure OpenAI utilisé par la prochaine connexion Realtime.",
+        "model15Hint": "Gardé pour comparaison : gpt-realtime-1.5 peut commencer une réponse par un jeton parasite (un chiffre ou une étiquette). gpt-realtime-2.1 reste le choix recommandé.",
+        "apiVersion": "Version de l'API",
+        "apiVersionGa": "GA",
+        "apiVersionPreview": "préversion",
+        "apiVersionHintGa": "GA : contrat stable, recommandé. WebRTC reste une fonction en préversion côté service.",
+        "apiVersionHintPreview": "Préversion de juin 2026 : tout ce qu'elle ajoute est repris dans la GA 2026-07-15, plus récente. Utile seulement pour comparer ; elle peut changer sans préavis.",
+        "apiVersionSameCode": "Aucun changement de code : sur toutes les versions proposées, l'app reçoit les mêmes événements et appelle ses outils un par un (mesuré). S'applique à la prochaine session vocale.",
+        "apiVersionDocs": "Nouveautés de {{version}} (Microsoft Learn)",
+        "apiVersionRealtime": "Relais Realtime : GA v1 uniquement (/openai/v1/realtime). L'API en préversion a été retirée le 30 avril 2026, il n'y a donc rien à choisir ; passez sur Voice Live pour choisir une version.",
+        "useVectorQuery": "Recherche hybride vectorielle",
+        "hdStyle": "Style de voix premium",
+        "hdStyleHint": "S'applique aux voix Dragon HD. MAI-Voice-2 utilise sa prosodie naturelle sans le style générique.",
+        "hdStyleDegree": "Intensité du style",
+        "transcriptionLang": "Langue de transcription Realtime",
+        "realtimeTranscriptionModel": "Modèle transcription live",
+        "realtimeTranscriptionHint": "Utilisé par le micro Realtime. Les modèles MAI-Transcribe ne sont pas acceptés ici.",
+        "voiceLiveTranscription": "Modèle de transcription Voice Live",
+        "voiceLivePhrases": "Vocabulaire Voice Live (une expression par ligne)",
+        "voiceLiveHint": "Partagé entre utilisateurs et appliqué aux nouvelles sessions Voice Live. 50 caractères maximum par expression, sans virgule ; 200 expressions pour la version 2, 10 000 pour la 2.5 (préversion), dans la limite de 1 Mio par requête. Les anciens déploiements peuvent être limités à 50. Réinitialisé au redémarrage du serveur.",
+        "voiceLiveSave": "Appliquer les réglages Voice Live",
+        "voiceLiveSaveError": "Impossible d'enregistrer les réglages Voice Live.",
+        "langFrench": "Français",
+        "langEnglish": "Anglais",
+        "langGerman": "Allemand",
+        "langSpanish": "Espagnol",
+        "langJapanese": "Japonais",
+        "langAuto": "Détection automatique",
+        "displaySection": "Affichage",
+        "observabilitySection": "Observabilité",
+        "openTelemetry": "Ouvrir la télémétrie",
+        "language": "Langue",
+        "latencyToast": "Latence par tour",
+        "latencyToastDesc": "Affiche le temps de chaque étape et l'ID de trace Application Insights."
+    },
+    "transcript": {
+        "title": "Transcriptions",
+        "download": "Télécharger les transcriptions",
+        "close": "Fermer le panneau",
+        "tabRealtime": "Temps réel",
+        "tabCapture": "Capture vocale",
+        "userLivePrefix": "Utilisateur",
+        "inProgress": "En cours...",
+        "generating": "En cours de génération...",
+        "empty": "Commencez à parler pour voir le transcript des conversations",
+        "noTranscriptToDownload": "Aucun transcript à télécharger",
+        "roleUser": "Utilisateur",
+        "roleAssistant": "Assistant IA"
+    },
+    "telemetry": {
+        "title": "Télémétrie Microsoft Foundry",
+        "refresh": "Rafraîchir les données",
+        "tabOverview": "Vue d'ensemble",
+        "tabTools": "Outils",
+        "statsToolCalls": "Appels d'outils",
+        "statsSearches": "Recherches",
+        "knowledgeBase": "Base de connaissances",
+        "active": "Actifs",
+        "none": "Aucun",
+        "recentTools": "Outils utilisés récemment",
+        "searchPreview": "Recherche: \"{{query}}\"",
+        "noToolsUsed": "Aucun outil utilisé",
+        "callsAppearHere": "Les appels d'outils apparaîtront ici",
+        "toolCallTraces": "Traces des appels d'outils",
+        "noToolCalls": "Aucun appel d'outil",
+        "unavailable": "Télémétrie non disponible"
+    },
+    "tech": {
+        "title": "Technologies utilisées",
+        "close": "Fermer",
+        "frontend": "Frontend",
+        "backend": "Backend",
+        "ai": "Intelligence Artificielle",
+        "searchData": "Recherche & Données",
+        "observability": "Observabilité",
+        "infrastructure": "Infrastructure",
+        "react": "Bibliothèque UI moderne avec hooks",
+        "typescript": "Typage statique pour JavaScript",
+        "tailwind": "Framework CSS utility-first",
+        "vite": "Outil de build ultra-rapide",
+        "lucide": "Icônes SVG modulaires",
+        "python": "Langage de programmation principal",
+        "aiohttp": "Framework web asynchrone",
+        "azureIdentity": "Authentification Azure",
+        "pydantic": "Validation de données",
+        "azureOpenAI": "Modèles GPT en temps réel",
+        "whisper": "Reconnaissance vocale",
+        "tts": "Synthèse vocale",
+        "azureAISearch": "Recherche hybride sémantique",
+        "vectorSearch": "Recherche vectorielle avancée",
+        "blob": "Stockage de documents",
+        "azureMonitor": "Monitoring et télémétrie",
+        "opentelemetry": "Tracing distribué",
+        "appInsights": "Analytics et diagnostics",
+        "liveMetrics": "Métriques en temps réel",
+        "containerApps": "Hébergement serverless",
+        "acr": "Registry Docker privé",
+        "bicep": "Infrastructure as Code",
+        "azd": "Déploiement automatisé",
+        "architecture": "Architecture",
+        "architectureBody": "Application moderne cloud-native avec architecture RAG (Retrieval-Augmented Generation), observabilité complète et déploiement automatisé sur Azure"
+    },
+    "debugTiming": {
+        "title": "Diagnostic des temps",
+        "clear": "Effacer les mesures",
+        "close": "Fermer le panneau de diagnostic",
+        "resize": "Changer la taille du panneau ({{size}})",
+        "size": {
+            "compact": "compacte",
+            "normal": "normale",
+            "wide": "large"
+        },
+        "runCount": "{{count}} mesures",
+        "running": "En cours",
+        "completed": "Terminée",
+        "failed": "Échec",
+        "cancelled": "Interrompue",
+        "clientIntervals": "Temps entre événements du navigateur, hors mesure serveur",
+        "emptyTitle": "Aucune mesure pour le moment",
+        "emptyHint": "Parlez ou connectez l’avatar pour lancer un diagnostic."
+    },
+    "help": {
+        "open": "Aide & exemples",
+        "title": "Guide d'utilisation - Assistant IA Contoso",
+        "subtitle": "Explorez les questions types, les APIs et les fonctionnalités. Copiez-collez un exemple pour tester.",
+        "nav": {
+            "overview": "Vue d'ensemble",
+            "questionTypes": "Questions types",
+            "apis": "APIs disponibles",
+            "features": "Fonctionnalités"
+        },
+        "overview": {
+            "title": "Vue d'ensemble",
+            "subtitle": "Comment utiliser l'assistant vocal + RAG dans cette démo.",
+            "howToTitle": "Bien démarrer",
+            "bullets": [
+                "Donnez du contexte : commencez par “Je suis <nom>” pour utiliser les données de démo.",
+                "Posez une question courte et précise (contrat, sinistre, assistance, agence, météo…).",
+                "Choisissez Vocal ou Texte, puis activez si besoin Voix premium ou Avatar.",
+                "Si vous voulez vérifier, ouvrez la section Sources/grounding (quand disponible).",
+                "Vous pouvez copier-coller des exemples dans l'onglet Questions types.",
+                "Activez 'Persona proactive (Cerise)' dans les paramètres (⚙️) pour tester des suggestions fondées sur les données fictives de démonstration."
+            ]
+        },
+        "questions": {
+            "title": "Questions que vous pouvez poser",
+            "subtitle": "Exemples basés sur les données de démo (clic sur l'icône pour copier).",
+            "groups": [
+                {
+                    "title": "Informations personnelles · Contrats",
+                    "items": [
+                        "Je suis Jérôme Pareille : quel est mon contrat santé collectif (bénéficiaires, prime, statut) ?",
+                        "Je suis Jean Dupont : peux-tu retrouver mes contrats (type, prime, statut) ?",
+                        "Je suis Anne Lefebvre : rappelle-moi mon contrat professionnel (activité, prime, statut).",
+                        "Je suis Sophie Dubois : quel est mon niveau de couverture santé et combien de bénéficiaires ?"
+                    ]
+                },
+                {
+                    "title": "Sinistres · Déclaration & suivi",
+                    "items": [
+                        "Je suis Jean Dupont : j’ai eu une collision auto. Où en est mon dossier (expertise, responsabilités) ?",
+                        "Je suis Marie Martin : dégât des eaux dans la salle de bain. Quelles étapes et quels justificatifs fournir ?",
+                        "Je suis Julien Moreau : on m’a volé ma moto. Quels délais et quels documents (plainte, factures) ?",
+                        "Je suis Catherine Leroy : où en est mon dossier bris de glace (pare-brise) ?",
+                        "Je suis Michel Rousseau : tempête, tuiles arrachées. Comment déclarer et quelles preuves/devis envoyer ?",
+                        "Je suis Pierre Leroy : où en est ma demande de rachat partiel de 8 000 € sur mon assurance vie ?",
+                        "Je suis Jérôme Pareille : où en est ma demande de prise en charge dentaire et que dois-je envoyer ?"
+                    ]
+                },
+                {
+                    "title": "Assistance · Agences & contact",
+                    "items": [
+                        "Comment contacter l’assistance 24/7 ou trouver mon agence la plus proche ?",
+                        "Où se trouve l’agence Contoso à Bordeaux et qui sont les conseillers ?"
+                    ]
+                },
+                {
+                    "title": "Garanties habitation · Démarches",
+                    "items": [
+                        "Quels sont les délais pour déclarer un sinistre vol ou catastrophe naturelle ?",
+                        "Mon chat a détruit mes rideaux. La responsabilité civile couvre-t-elle les dégâts des animaux ?"
+                    ]
+                },
+                {
+                    "title": "Contexte public · Météo, crues",
+                    "items": [
+                        "Y a-t-il une vigilance météo ou un risque d’inondation à Bordeaux aujourd’hui ?",
+                        "Je suis Michel Rousseau : cherche ma commune dans mon contrat habitation, puis dis-moi s’il y a un risque d’inondation chez moi.",
+                        "Quelle est la météo à Paris aujourd’hui ?"
+                    ]
+                },
+                {
+                    "title": "Vente proactive · Cerise 🎯",
+                    "items": [
+                        "Bonjour, je suis Jean Dupont. Je vous appelle au sujet de mon dossier de collision auto.",
+                        "Je suis Catherine Leroy, j’ai eu un souci avec mon pare-brise. Où en est mon dossier ?",
+                        "Je suis Julien Moreau, on m'a volé ma moto. Où en est l'enquête ?",
+                        "Merci Cerise, c'est bon je n'ai plus de questions."
+                    ]
+                }
+            ]
+        },
+        "apis": {
+            "title": "APIs disponibles",
+            "subtitle": "Outils appelés automatiquement par l'assistant pour rechercher et récupérer des informations.",
+            "none": "Aucune API listée.",
+            "items": [
+                {
+                    "name": "search",
+                    "description": "Recherche dans la base de connaissances (obligatoire avant toute réponse assurance)."
+                },
+                {
+                    "name": "report_grounding",
+                    "description": "Affiche les sources utilisées + niveau de confiance (pour l'UI)."
+                },
+                {
+                    "name": "get_policies",
+                    "description": "Récupère les contrats/polices d'assurance de la démo."
+                },
+                {
+                    "name": "get_claims",
+                    "description": "Récupère les sinistres déclarés (statut, montants, dates…)."
+                },
+                {
+                    "name": "get_agencies",
+                    "description": "Trouve les agences de démo (Lyon, Paris, Bordeaux) et leurs conseillers."
+                },
+                {
+                    "name": "get_contact_info",
+                    "description": "Récupère les informations de contact Contoso."
+                },
+                {
+                    "name": "search_public_context",
+                    "description": "Cherche des informations publiques officielles (météo, vigilance, crues) sur Météo-France, Vigicrues ou Géorisques. Ne remplace pas la couverture du contrat."
+                }
+            ]
+        },
+        "features": {
+            "title": "Fonctionnalités",
+            "subtitle": "Ce que la démo montre côté UX et IA.",
+            "items": [
+                "Conversation vocale en temps réel avec Azure Voice Live (reconnaissance + réponse audio), ou chat texte avec réponse audio.",
+                "Avatar animé (Azure Speech) et voix premium pour incarner l'assistant.",
+                "RAG : recherche dans une base de connaissance pour des réponses ancrées (grounded), avec les sources affichées.",
+                "Données clients de démo (contrats, sinistres, agences, contacts) servies par un serveur MCP.",
+                "Contexte public : météo, vigilance et crues depuis des sites officiels, affichés comme sources publiques.",
+                "Copie rapide des exemples de questions.",
+                "Transcriptions, panneau debug et télémétrie pour comprendre les appels d'outils et les latences.",
+                "Déploiement cloud-native sur Azure (Container Apps + azd).",
+                "Persona proactive Cerise : conseils fondés sur les données fictives disponibles, sans promotion ni alerte non vérifiée (activer dans ⚙️ Paramètres)."
+            ]
+        },
+        "copy": "Copier",
+        "copied": "Copié",
+        "close": "Fermer",
+        "noExamples": "Aucun exemple disponible.",
+        "techTitle": "Technologies de cette démo",
+        "techBody": "• Azure Voice Live (gpt-realtime-2.1) pour la conversation vocale, en WebRTC avec repli WebSocket\n• Azure OpenAI Realtime (moteur avancé) et GPT-Audio pour le chat texte avec réponse audio\n• Azure AI Search pour la recherche hybride + le ranking sémantique, avec des embeddings pour le grounding\n• Azure Speech : voix Dragon HD / MAI-Voice, avatar et transcription MAI-Transcribe\n• Serveur MCP pour les données clients de démo, Web IQ pour les sources publiques officielles\n• Azure Container Apps pour l’hébergement + azd pour le déploiement"
+    },
+    "history": {
+        "answerHistory": "Historique des réponses",
+        "noHistory": "Aucun historique de conversation pour le moment."
+    },
+    "groundingFiles": {
+        "title": "Informations d'assurance",
+        "description": "Sources utilisées pour répondre à votre question."
+    },
+    "voiceSelector": {
+        "realtimeVoice": "Voix temps réel",
+        "textChatVoice": "Voix du chat texte",
+        "selectVoice": "Sélectionnez la voix de votre assistant IA",
+        "selected": "Sélectionnée",
+        "footerNote": "Le changement de voix s'applique aux modes Temps réel et GPT-Audio",
+        "voices": {
+            "alloy": "Voix neutre et équilibrée",
+            "ash": "Voix chaleureuse et amicale",
+            "ballad": "Voix narrative et expressive",
+            "cedar": "Voix calme et posée",
+            "coral": "Voix vive et énergique",
+            "echo": "Voix claire et professionnelle",
+            "marin": "Voix sophistiquée et élégante",
+            "sage": "Voix sage et mature",
+            "shimmer": "Voix légère et agréable",
+            "verse": "Voix poétique et rythmée"
+        }
+    },
+    "voiceEngine": {
+        "label": "Moteur vocal",
+        "live": "Microsoft Voice Live (recommandé)",
+        "realtime": "Azure OpenAI Realtime",
+        "hint": "Voice Live utilise WebRTC et repasse en WebSocket si le réseau bloque l’UDP.",
+        "lockedHint": "Arrêtez la conversation pour changer de moteur.",
+        "statusLive": "Voix temps réel : Voice Live · {{transport}}",
+        "statusRealtime": "Voix temps réel : Azure OpenAI Realtime",
+        "liveVoice": "Voix : Vivienne HD (Voice Live)"
+    },
+    "latency": {
+        "title": "Latence du tour",
+        "close": "Fermer",
+        "tool": "Outil {{name}}",
+        "failed": "échec",
+        "copyTrace": "Copier l'ID de trace",
+        "copied": "ID de trace copié",
+        "slowestHint": "{{stage}} dépasse son budget de {{budget}}.",
+        "stage": {
+            "connect": "Connexion Voice Live",
+            "negotiate": "Négociation WebRTC",
+            "first_audio": "Premier son après la question",
+            "chat": {
+                "model": "Réponse GPT-Audio",
+                "turn": "Tour complet (texte)",
+                "first_text": "Premiers mots affichés"
+            }
+        }
+    },
+    "customerCard": {
+        "label": "Client reconnu",
+        "recognized": "Client reconnu",
+        "policy": "Contrat {{number}}",
+        "close": "Fermer la fiche client",
+        "nextAction": "À faire :",
+        "history_one": "{{count}} échange précédent",
+        "history_other": "{{count}} échanges précédents",
+        "firstContact": "Premier contact avec ce client.",
+        "agent": "Conseiller : {{name}}",
+        "kind": {
+            "claim": "Sinistre",
+            "info": "Information",
+            "emergency": "Urgence",
+            "other": "Échange"
+        }
+    }
+}

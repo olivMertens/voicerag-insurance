@@ -1,0 +1,19 @@
+# Backend
+**/*.pyc
+**/__pycache__
+**/.env
+**/conversation_logs
+**/_debug_env.py
+
+## Will be built by multistage docker build
+**/static
+
+# Frontend
+**/node_modules
+
+# Dev/docs
+**/.git
+**/docs
+**/*.md
+**/.vscode
+**/.idea

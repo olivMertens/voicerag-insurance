@@ -1,0 +1,52 @@
+[project]
+name = "voicerag-insurance-demo"
+version = "2.0.0"
+description = "Hybrid voice + text RAG demo for insurance using Azure OpenAI Realtime & GPT-Audio APIs"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+dependencies = [
+    "aiohttp>=3.9.3",
+    "azure-identity>=1.18.0",
+    "azure-core>=1.32.0",
+    "azure-search-documents>=11.6.0",
+    "azure-storage-blob>=12.23.1",
+    "azure-monitor-opentelemetry",
+    "azure-cognitiveservices-speech>=1.49.0",
+    "azure-ai-voicelive[aiohttp]==1.3.1",
+    "opentelemetry-api>=1.21.0",
+    "python-dotenv>=1.0.1",
+    "gunicorn>=23.0.0",
+    "openai>=1.58.0",
+    "httpx>=0.27.0",
+    "pydantic>=2.10.0",
+    "pypdf>=4.0.2",
+    "requests>=2.32.0",
+    "rich>=12.6.0",
+    "webiq==1.2.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.8.0",
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.24.0",
+]
+api = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.32.0",
+    "mcp==2.3.0",
+]
+
+[tool.ruff]
+target-version = "py311"
+lint.select = ["E", "F", "I", "UP"]
+lint.ignore = ["E501", "E701"]
+src = ["app/backend", "app/api"]
+
+[tool.ruff.format]
+quote-style = "double"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

@@ -1,0 +1,67 @@
+[
+  {
+    "category": "Habitation",
+    "title": "Assurance habitation : est-elle obligatoire ?",
+    "chunk": "En pratique, l'assurance habitation est généralement obligatoire pour les locataires (au minimum la responsabilité locative), souvent exigée par le bailleur. Pour les copropriétaires, une assurance peut être imposée par le règlement de copropriété et il est fortement recommandé d'être assuré. Pour un propriétaire occupant, elle n'est pas toujours légalement obligatoire mais elle est vivement conseillée pour couvrir les dommages au logement et la responsabilité civile."
+  },
+  {
+    "category": "Responsabilité civile",
+    "title": "Responsabilité civile (vie privée) : ce que cela couvre",
+    "chunk": "La responsabilité civile (RC) vie privée vise à prendre en charge les dommages que vous (ou les personnes de votre foyer) causez involontairement à autrui : dommages corporels, matériels et parfois immatériels. Exemples typiques : un enfant casse un objet chez un voisin, votre animal blesse quelqu'un, un dégât des eaux touche l'appartement du dessous. Les exclusions et plafonds dépendent du contrat."
+  },
+  {
+    "category": "Responsabilité civile",
+    "title": "RC occupant / propriétaire : quelles différences ?",
+    "chunk": "On distingue souvent la RC vie privée et des responsabilités liées au logement : responsabilité de l'occupant (dommages causés au logement ou aux tiers du fait de l'occupation) et, selon les situations, responsabilité du propriétaire (propriétaire occupant ou non occupant). Les intitulés exacts varient selon les contrats, mais l'idée est de couvrir les dommages causés à des tiers du fait du logement (ex. fuite, incendie se propageant)."
+  },
+  {
+    "category": "Garanties habitation",
+    "title": "Garanties habitation : dommages aux biens (exemples fréquents)",
+    "chunk": "Dans une MRH, les garanties fréquemment rencontrées couvrent, selon les formules : incendie, explosion, dégâts des eaux, vol et tentative de vol, vandalisme, bris de glace, événements climatiques (tempête, grêle) et catastrophes naturelles/technologiques (souvent dans un cadre réglementé). Les conditions (franchise, plafonds, exigences de sécurité) varient selon le contrat."
+  },
+  {
+    "category": "Sinistres",
+    "title": "Déclarer un sinistre : informations à préparer",
+    "chunk": "Pour déclarer un sinistre, préparez au minimum : la date et l'heure, le lieu, les circonstances, une description des dommages, des photos/vidéos si possible, l'identité des tiers impliqués (voisins, artisans, etc.) et les premiers justificatifs (factures, devis). En cas de vol, une plainte ou un récépissé est souvent demandé."
+  },
+  {
+    "category": "Gestion du contrat",
+    "title": "Pourquoi et quand mettre à jour son contrat habitation",
+    "chunk": "Il est utile de mettre à jour votre contrat habitation lorsque votre situation change : déménagement, travaux, extension, achat de biens de valeur, changement d'occupation (location, colocation), évolution des risques (ex. nouveaux équipements). L'objectif est d'éviter les mauvaises surprises en cas de sinistre (plafonds insuffisants, garanties non adaptées)."
+  },
+  {
+    "category": "Habitation",
+    "title": "Logement inhabitable : que faire en priorité ?",
+    "chunk": "Si le logement est inhabitable (incendie, dégât des eaux majeur, effraction importante), sécurisez d'abord les personnes et les lieux, puis contactez votre assistance/assureur pour organiser les solutions (hébergement temporaire, sécurisation, artisans). Conservez toutes les preuves et justificatifs (photos, factures, notes de frais) et déclarez le sinistre dès que possible."
+  },
+  {
+    "category": "Sinistres",
+    "title": "Cambriolage : premières actions",
+    "chunk": "En cas de cambriolage : ne touchez pas aux traces, sécurisez l'accès si nécessaire, faites l'inventaire des objets volés, prenez des photos, et déposez plainte rapidement. Gardez le récépissé de plainte, il est souvent demandé pour le dossier d'assurance. Déclarez le sinistre dans les délais applicables."
+  },
+  {
+    "category": "Sinistres",
+    "title": "Dégât des eaux : premiers gestes",
+    "chunk": "En cas de dégât des eaux : coupez l'arrivée d'eau si possible, protégez vos biens, coupez l'électricité si risque, identifiez la source (chez vous / voisin / parties communes), prenez des photos et conservez les éléments endommagés. Si un tiers est concerné (voisin), notez ses coordonnées. Déclarez rapidement le sinistre."
+  },
+  {
+    "category": "Sinistres",
+    "title": "Incendie : premiers gestes",
+    "chunk": "En cas d'incendie : appelez les secours (18 ou 112), évacuez, ne prenez pas de risques. Une fois la situation sous contrôle, prenez des photos, dressez une liste des dommages, récupérez les documents utiles si possible, et contactez votre assureur/assistance pour la suite (hébergement, sécurisation, expert)."
+  },
+  {
+    "category": "Justificatifs",
+    "title": "Justificatifs courants demandés",
+    "chunk": "Les assureurs demandent souvent : photos/vidéos, factures d'achat, preuves de propriété, devis de réparation, dépôt de plainte (vol), coordonnées des tiers, rapports d'intervention (plombier, serrurier), et un RIB pour le versement. Les demandes exactes dépendent du sinistre et du contrat."
+  },
+  {
+    "category": "Généralités",
+    "title": "Franchise : définition",
+    "chunk": "La franchise est la part des dommages qui reste à votre charge en cas de sinistre (montant fixe ou pourcentage). Elle peut varier selon la garantie (vol, dégât des eaux, bris de glace, etc.) et selon les options. Elle est indiquée dans les conditions particulières de votre contrat."
+  },
+  {
+    "category": "Généralités",
+    "title": "Valeur à neuf, vétusté, valeur d'usage : notions",
+    "chunk": "Selon les contrats, l'indemnisation d'un bien peut se faire en valeur à neuf (avec conditions), en valeur d'usage (tenant compte de l'usure) ou avec application d'un taux de vétusté. Les modalités et plafonds sont définis dans les conditions de garantie et peuvent dépendre de l'âge du bien et du type d'équipement."
+  }
+]

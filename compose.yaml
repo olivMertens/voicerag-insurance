@@ -1,0 +1,45 @@
+# Local run of Myrtille in containers (Docker Compose or podman-compose).
+#
+#   pwsh scripts/docker-local.ps1          # build + start, then open http://localhost:8000
+#
+# Runtime configuration is read from app/backend/.env (see app/backend/.env.example).
+# NPM_REGISTRY / PIP_INDEX_URL are optional build-time package mirrors; the script
+# fills them from your user-level npm/pip config, so no mirror URL lives in the repo.
+name: myrtille-avatar
+
+services:
+  api:
+    build:
+      context: ./app/api
+      args:
+        PIP_INDEX_URL: ${PIP_INDEX_URL:-}
+    image: localhost/myrtille-avatar-api:local
+    environment:
+      RUNNING_IN_PRODUCTION: "true"
+    ports:
+      - "${MYRTILLE_BIND_ADDRESS:-127.0.0.1}:8765:8765"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8765/health', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  backend:
+    build:
+      context: ./app
+      args:
+        NPM_REGISTRY: ${NPM_REGISTRY:-}
+        PIP_INDEX_URL: ${PIP_INDEX_URL:-}
+    image: localhost/myrtille-avatar-backend:local
+    env_file:
+      - ./app/backend/.env
+    environment:
+      RUNNING_IN_PRODUCTION: "true"
+      # The insurance API runs in the sibling container.
+      AZURE_API_ENDPOINT: http://api:8765
+    ports:
+      - "${MYRTILLE_BIND_ADDRESS:-127.0.0.1}:8000:8000"
+    depends_on:
+      - api
+    restart: unless-stopped

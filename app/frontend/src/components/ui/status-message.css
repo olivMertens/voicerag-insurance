@@ -1,0 +1,31 @@
+/* Bars are full height and slide inside their overflow-hidden track: animating transform
+   stays on the compositor, animating height relaid out the page on every frame. */
+@keyframes barHeight1 {
+    0%,
+    100% {
+        transform: translateY(80%);
+    }
+    50% {
+        transform: translateY(20%);
+    }
+}
+
+@keyframes barHeight2 {
+    0%,
+    100% {
+        transform: translateY(60%);
+    }
+    50% {
+        transform: translateY(40%);
+    }
+}
+
+@keyframes barHeight3 {
+    0%,
+    100% {
+        transform: translateY(40%);
+    }
+    50% {
+        transform: translateY(60%);
+    }
+}

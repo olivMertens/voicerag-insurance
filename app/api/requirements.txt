@@ -1,0 +1,7 @@
+# Pinned from uv.lock — regenerate with: uv export --no-dev --no-hashes --no-emit-project
+fastapi==0.135.1
+uvicorn==0.42.0
+pydantic==2.12.5
+gunicorn==25.1.0
+python-dotenv==1.2.2
+mcp==2.3.0
