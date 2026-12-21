@@ -17,10 +17,31 @@ a fictitious insurer, by voice, text or video avatar. Each answer is grounded in
 demo customer data served through MCP. Every stage of a turn is traced with OpenTelemetry, so slow
 stages are visible directly in the app.
 
+## User Interface
+
+| Voice mode | Answer with sources and latency toast |
+| --- | --- |
+| ![Voice mode](docs/screenshots/voice.png) | ![Answer and latency toast](docs/screenshots/answer-latency.png) |
+
+| Video avatar and customization | Photo avatar (VASA-1) |
+| --- | --- |
+| ![Avatar panel](docs/screenshots/avatar-customize.png) | ![Photo avatar](docs/screenshots/avatar-photo.png) |
+
+| Settings: Essentials | Settings: Advanced | Mobile |
+| --- | --- | --- |
+| ![Settings, Essentials tab](docs/screenshots/settings.png) | ![Settings, Advanced tab](docs/screenshots/settings-advanced.png) | <img src="docs/screenshots/mobile.png" alt="Mobile" width="220"> |
+
+The UI ships with three themes (Glass, White, Black) driven by CSS variables, and five languages.
+Voice and avatar settings are locked while a voice session is starting or running. In text mode, start
+a new conversation to change them after sending a message. Photo previews load from Microsoft Learn and
+fall back to initials if unavailable.
+
+---
+
 ## Table of Contents
 
-- [Architecture](#architecture)
 - [User Interface](#user-interface)
+- [Architecture](#architecture)
 - [Features](#features)
 - [Observability](#observability)
 - [Insurance API and MCP](#insurance-api-and-mcp)
@@ -177,27 +198,6 @@ infra/                      # Bicep: Foundry, AI Search, Storage, Container Apps
 docs/architecture/          # voicerag-architecture.drawio + SVG/PNG exports
 compose.yaml                # Local containers (Docker Compose or Podman)
 ```
-
----
-
-## User Interface
-
-| Voice mode | Answer with sources and latency toast |
-| --- | --- |
-| ![Voice mode](docs/screenshots/voice.png) | ![Answer and latency toast](docs/screenshots/answer-latency.png) |
-
-| Video avatar and customization | Photo avatar (VASA-1) |
-| --- | --- |
-| ![Avatar panel](docs/screenshots/avatar-customize.png) | ![Photo avatar](docs/screenshots/avatar-photo.png) |
-
-| Settings: Essentials | Settings: Advanced | Mobile |
-| --- | --- | --- |
-| ![Settings, Essentials tab](docs/screenshots/settings.png) | ![Settings, Advanced tab](docs/screenshots/settings-advanced.png) | <img src="docs/screenshots/mobile.png" alt="Mobile" width="220"> |
-
-The UI ships with three themes (Glass, White, Black) driven by CSS variables, and five languages.
-Voice and avatar settings are locked while a voice session is starting or running. In text mode, start
-a new conversation to change them after sending a message. Photo previews load from Microsoft Learn and
-fall back to initials if unavailable.
 
 ---
 
